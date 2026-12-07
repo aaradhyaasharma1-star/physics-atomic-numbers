@@ -6,7 +6,9 @@ import csv
 data = {}
 
 
-with open(r"C:\Users\Aaradhya\Documents\elements.csv", "r") as file:
+import os
+
+with open(os.path.join(os.path.dirname(__file__), "elements.csv"), "r") as file:
     reader = csv.DictReader(file)
     for row in reader:
         # The actual key is the full header string, e.g., 'AtomicNumber,Element,MassNumber'
